@@ -1,0 +1,49 @@
+# Build output
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+install_manifest.txt
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Binaries and objects
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Generated instances and proofs
+*.cnf
+*.drat
+*.proof
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies and packaging
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+dist/
+
+# Local tooling
+.cache/
+.clangd/
